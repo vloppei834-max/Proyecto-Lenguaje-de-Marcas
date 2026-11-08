@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre los datos · Butaca</title>
+  <meta name="description" content="De dónde salen los datos de Butaca: la API de TMDB, su licencia y atribución, las peticiones realizadas y cómo se convierte el JSON en HTML.">
+</head>
+<body>
+  <!-- Enlace para saltar directamente al contenido principal -->
+  <a href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y navegación principal: igual en todo el sitio -->
+  <header>
+    <p><a href="index.html">Butaca</a></p>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="comparativa.html">Comparativa</a></li>
+        <li><a href="propuesta.html">Proponer película</a></li>
+        <li><a href="sobre-los-datos.html" aria-current="page">Sobre los datos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main id="contenido">
+    <h1>Sobre los datos</h1>
+    <p>Todo el contenido de Butaca sale de una API pública. Esta página cuenta cuál es, quién la mantiene, con qué condiciones se puede usar y cómo se ha convertido su respuesta en HTML.</p>
+
+    <!-- Datos de la API -->
+    <section>
+      <h2>La API</h2>
+      <dl>
+        <dt>Nombre</dt>
+        <dd>TMDB API, versión 3 (<span lang="en">The Movie Database</span>)</dd>
+        <dt>Categoría en Public APIs</dt>
+        <dd>Video</dd>
+        <dt>Mantenida por</dt>
+        <dd>TMDB, una base de datos de cine y series creada por su comunidad</dd>
+        <dt>Documentación</dt>
+        <dd><a href="https://developer.themoviedb.org/docs/getting-started">developer.themoviedb.org</a></dd>
+        <dt>Acceso</dt>
+        <dd>Con clave de API gratuita (<span lang="en">apiKey</span>) y conexión HTTPS</dd>
+      </dl>
+    </section>
+
+    <!-- Licencia y atribución exigida por TMDB -->
+    <section>
+      <h2>Licencia y atribución</h2>
+      <p>TMDB permite usar su API gratis en proyectos no comerciales, siempre que se le atribuyan los datos y las imágenes. Butaca es un proyecto educativo sin ánimo de lucro. TMDB indica además que no reclama la propiedad de las imágenes ni de los datos de la API.</p>
+      <p>Por eso todos los datos, los textos de las sinopsis y los pósters de este sitio se atribuyen a <a href="https://www.themoviedb.org">TMDB</a>. El aviso que exige TMDB, y que aparece en el pie de todas las páginas, es este:</p>
+      <blockquote lang="en">
+        <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+      </blockquote>
+      <!-- Logo de TMDB (opcional): descárgalo de https://www.themoviedb.org/about/logos-attribution
+           y guárdalo como assets/img/tmdb-logo.svg. Cuando el archivo exista, quita los marcadores
+           del comentario de la línea siguiente y pon en width y height el tamaño real del archivo. -->
+      <!-- <p><img src="assets/img/tmdb-logo.svg" alt="Logotipo de TMDB" width="ANCHO" height="ALTO"></p> -->
+    </section>
+
+    <!-- Peticiones hechas a la API -->
+    <section>
+      <h2>Qué peticiones se hacen</h2>
+      <p>Las respuestas se guardaron el <time datetime="2026-11-08">8 de noviembre de 2026</time> en la carpeta <code>datos/</code>, y el contenido del sitio sale de esos archivos. En las direcciones, <code>TU_CLAVE</code> sustituye a la clave personal, que no se publica.</p>
+      <table>
+        <caption>Peticiones realizadas a TMDB</caption>
+        <thead>
+          <tr>
+            <th scope="col">Petición</th>
+            <th scope="col">Para qué sirve</th>
+            <th scope="col">Dónde se guarda</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><code>https://api.themoviedb.org/3/movie/top_rated?language=es-ES&amp;page=1&amp;api_key=TU_CLAVE</code></th>
+            <td>Lista de las 20 películas mejor valoradas. Es la base del catálogo y de la portada.</td>
+            <td><code>datos/catalogo.json</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><code>https://api.themoviedb.org/3/genre/movie/list?language=es-ES&amp;api_key=TU_CLAVE</code></th>
+            <td>Lista de géneros, para convertir los números de <code>genre_ids</code> en nombres.</td>
+            <td><code>datos/genero.json</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><code>https://api.themoviedb.org/3/movie/{id}?language=es-ES&amp;append_to_response=videos,credits&amp;include_video_language=es,en&amp;api_key=TU_CLAVE</code></th>
+            <td>Detalle de cada una de las ocho películas de la comparativa: duración, presupuesto, recaudación, director, reparto y vídeos.</td>
+            <td><code>datos/{id}-{nombre}.json</code>, por ejemplo <code>datos/278-cadena-perpetua.json</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><code>https://image.tmdb.org/t/p/w500/{poster_path}</code></th>
+            <td>Descarga de los pósters. Esta petición no necesita clave.</td>
+            <td><code>assets/img/poster-{id}.jpg</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Ejemplo real: el JSON de la API y el HTML en el que se convierte -->
+    <section>
+      <h2>Del JSON al HTML</h2>
+      <p>Un ejemplo con <cite>Cadena perpetua</cite>. Primero, un fragmento de lo que devuelve la API; después, el HTML en el que se ha convertido. Cada dato se marca según lo que significa para quien lee la página, no según cómo se ve.</p>
+
+      <h3>Fragmento del JSON</h3>
+      <pre><code>{
+  "budget": 25000000,
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 80,
+      "name": "Crimen"
+    }
+  ],
+  "release_date": "1994-09-23",
+  "revenue": 28341469,
+  "runtime": 143,
+  "tagline": "El miedo te hace prisionero. Sólo la esperanza puede liberar.",
+  "title": "Cadena perpetua",
+  "vote_average": 8.735,
+  "vote_count": 31797
+}</code></pre>
+
+      <h3>El HTML resultante</h3>
+      <pre><code>&lt;header&gt;
+  &lt;h1&gt;Cadena perpetua&lt;/h1&gt;
+  &lt;p&gt;El miedo te hace prisionero. Sólo la esperanza puede liberar.&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;!-- ... --&gt;
+
+&lt;dl&gt;
+  &lt;dt&gt;Estreno&lt;/dt&gt;
+  &lt;dd&gt;&lt;time datetime="1994-09-23"&gt;23 de septiembre de 1994&lt;/time&gt;&lt;/dd&gt;
+  &lt;dt&gt;Duración&lt;/dt&gt;
+  &lt;dd&gt;&lt;time datetime="PT143M"&gt;143 min&lt;/time&gt;&lt;/dd&gt;
+  &lt;dt&gt;Géneros&lt;/dt&gt;
+  &lt;dd&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Drama&lt;/li&gt;
+      &lt;li&gt;Crimen&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/dd&gt;
+  &lt;dt&gt;Presupuesto&lt;/dt&gt;
+  &lt;dd&gt;&lt;data value="25000000"&gt;25.000.000 USD&lt;/data&gt;&lt;/dd&gt;
+  &lt;dt&gt;Recaudación&lt;/dt&gt;
+  &lt;dd&gt;&lt;data value="28341469"&gt;28.341.469 USD&lt;/data&gt;&lt;/dd&gt;
+  &lt;dt&gt;Nota en TMDB&lt;/dt&gt;
+  &lt;dd&gt;&lt;data value="8.735"&gt;8,7&lt;/data&gt; sobre 10 (&lt;data value="31797"&gt;31.797&lt;/data&gt; votos)&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+
+      <ul>
+        <li><code>title</code> y <code>tagline</code> pasan a ser el título principal y el lema de la ficha.</li>
+        <li><code>release_date</code> se convierte en un elemento <code>&lt;time&gt;</code> que entienden las personas (23 de septiembre de 1994) y las máquinas (<code>1994-09-23</code>).</li>
+        <li><code>runtime</code> (143) pasa a ser <code>&lt;time datetime="PT143M"&gt;</code> con su unidad, minutos.</li>
+        <li>La lista <code>genres</code> se convierte en una lista <code>&lt;ul&gt;</code>, y de cada objeto solo se usa <code>name</code>.</li>
+        <li><code>budget</code>, <code>revenue</code> y <code>vote_average</code> son números: van en <code>&lt;data&gt;</code> con su valor para máquinas, y se escriben con unidad (USD) y separadores de miles en español.</li>
+        <li>Cada par «nombre: valor» va en una lista de descripción <code>&lt;dl&gt;</code>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Pie de página con la atribución obligatoria a TMDB -->
+  <footer>
+    <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  </footer>
+</body>
+</html>

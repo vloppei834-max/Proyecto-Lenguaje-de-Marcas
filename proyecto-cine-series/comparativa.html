@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparativa · Butaca</title>
+  <meta name="description" content="Tabla comparativa de ocho películas de Butaca: duración, presupuesto, recaudación y nota en TMDB.">
+</head>
+<body>
+  <!-- Enlace para saltar directamente al contenido principal -->
+  <a href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y navegación principal: igual en todo el sitio -->
+  <header>
+    <p><a href="index.html">Butaca</a></p>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="comparativa.html" aria-current="page">Comparativa</a></li>
+        <li><a href="propuesta.html">Proponer película</a></li>
+        <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main id="contenido">
+    <h1>Comparativa de películas</h1>
+    <p>Ocho películas de Butaca frente a frente, ordenadas por año de estreno. La última fila de la tabla es la media de las ocho.</p>
+
+    <table>
+      <caption>Comparativa de ocho películas: estreno, duración, presupuesto, recaudación y nota en TMDB</caption>
+      <!-- Cabeceras de columna -->
+      <thead>
+        <tr>
+          <th scope="col">Película</th>
+          <th scope="col">Estreno</th>
+          <th scope="col">Duración (min)</th>
+          <th scope="col">Presupuesto (USD)</th>
+          <th scope="col">Recaudación (USD)</th>
+          <th scope="col">Nota (sobre 10)</th>
+          <th scope="col">Votos</th>
+        </tr>
+      </thead>
+      <!-- Una fila por película: el título hace de cabecera de fila -->
+      <tbody>
+        <tr>
+          <th scope="row"><a href="fichas/el-padrino.html">El padrino</a></th>
+          <td><time datetime="1972-03-14">1972</time></td>
+          <td><data value="175">175</data></td>
+          <td><data value="6000000">6.000.000</data></td>
+          <td><data value="245066411">245.066.411</data></td>
+          <td><data value="8.689">8,7</data></td>
+          <td><data value="23938">23.938</data></td>
+        </tr>
+        <tr>
+          <th scope="row">El padrino II</th>
+          <td><time datetime="1974-12-20">1974</time></td>
+          <td><data value="200">200</data></td>
+          <td><data value="13000000">13.000.000</data></td>
+          <td><data value="102600000">102.600.000</data></td>
+          <td><data value="8.573">8,6</data></td>
+          <td><data value="14582">14.582</data></td>
+        </tr>
+        <tr>
+          <th scope="row">La lista de Schindler</th>
+          <td><time datetime="1993-12-15">1993</time></td>
+          <td><data value="195">195</data></td>
+          <td><data value="22000000">22.000.000</data></td>
+          <td><data value="321365567">321.365.567</data></td>
+          <td><data value="8.57">8,6</data></td>
+          <td><data value="18158">18.158</data></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="fichas/cadena-perpetua.html">Cadena perpetua</a></th>
+          <td><time datetime="1994-09-23">1994</time></td>
+          <td><data value="143">143</data></td>
+          <td><data value="25000000">25.000.000</data></td>
+          <td><data value="28341469">28.341.469</data></td>
+          <td><data value="8.735">8,7</data></td>
+          <td><data value="31797">31.797</data></td>
+        </tr>
+        <tr>
+          <th scope="row">La milla verde</th>
+          <td><time datetime="1999-12-10">1999</time></td>
+          <td><data value="189">189</data></td>
+          <td><data value="60000000">60.000.000</data></td>
+          <td><data value="286801374">286.801.374</data></td>
+          <td><data value="8.505">8,5</data></td>
+          <td><data value="20103">20.103</data></td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="fichas/el-viaje-de-chihiro.html">El viaje de Chihiro</a></th>
+          <td><time datetime="2001-07-20">2001</time></td>
+          <td><data value="122">122</data></td>
+          <td><data value="19000000">19.000.000</data></td>
+          <td><data value="274925095">274.925.095</data></td>
+          <td><data value="8.5">8,5</data></td>
+          <td><data value="19192">19.192</data></td>
+        </tr>
+        <tr>
+          <th scope="row">El señor de los anillos: El retorno del rey</th>
+          <td><time datetime="2003-12-17">2003</time></td>
+          <td><data value="202">202</data></td>
+          <td><data value="94000000">94.000.000</data></td>
+          <td><data value="1118888979">1.118.888.979</data></td>
+          <td><data value="8.506">8,5</data></td>
+          <td><data value="27778">27.778</data></td>
+        </tr>
+        <tr>
+          <th scope="row">El caballero oscuro</th>
+          <td><time datetime="2008-07-16">2008</time></td>
+          <td><data value="152">152</data></td>
+          <td><data value="185000000">185.000.000</data></td>
+          <td><data value="1008480529">1.008.480.529</data></td>
+          <td><data value="8.5">8,5</data></td>
+          <td><data value="37266">37.266</data></td>
+        </tr>
+      </tbody>
+      <!-- Fila de resumen: media de las ocho películas -->
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="2">Media de las ocho</th>
+          <td><data value="172.25">172,25</data></td>
+          <td><data value="53000000">53.000.000</data></td>
+          <td><data value="423308678">423.308.678</data></td>
+          <td><data value="8.57">8,57</data></td>
+          <td><data value="24102">24.102</data></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <!-- Datos curiosos calculados a partir de la tabla -->
+    <section>
+      <h2>Qué se ve en la tabla</h2>
+      <ul>
+        <li>La más larga es <cite>El señor de los anillos: El retorno del rey</cite>, con 202 minutos.</li>
+        <li>La mejor nota es la de <cite>Cadena perpetua</cite>: 8,7 sobre 10.</li>
+        <li>La que más ha recaudado es <cite>El señor de los anillos: El retorno del rey</cite>: 1.118.888.979 USD.</li>
+        <li>La más rentable respecto a su presupuesto es <cite>El padrino</cite>: recaudó unas 41 veces lo que costó.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Pie de página con la atribución obligatoria a TMDB -->
+  <footer>
+    <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  </footer>
+</body>
+</html>

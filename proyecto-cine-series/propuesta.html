@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proponer una película · Butaca</title>
+  <meta name="description" content="Formulario para proponer una película nueva para el catálogo de Butaca: título, fecha, género, duración, imagen y tráiler.">
+</head>
+<body>
+  <!-- Enlace para saltar directamente al contenido principal -->
+  <a href="#contenido">Saltar al contenido</a>
+
+  <!-- Cabecera y navegación principal: igual en todo el sitio -->
+  <header>
+    <p><a href="index.html">Butaca</a></p>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="comparativa.html">Comparativa</a></li>
+        <li><a href="propuesta.html" aria-current="page">Proponer película</a></li>
+        <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main id="contenido">
+    <h1>Proponer una película</h1>
+    <p>¿Echas en falta alguna película? Rellena este formulario para proponerla. Los campos marcados como <strong>(obligatorio)</strong> hay que completarlos; los marcados como <strong>(opcional)</strong> puedes dejarlos vacíos. Por ahora el formulario no se envía a ningún servidor: el navegador solo comprueba que los datos sean correctos.</p>
+
+    <!-- Formulario de propuesta. Sin atributo action: por ahora no se envía a ningún servidor,
+         el navegador solo comprueba que los datos sean válidos. -->
+    <form>
+      <!-- Datos básicos de la película -->
+      <fieldset>
+        <legend>Datos básicos</legend>
+
+        <p>
+          <label for="titulo">Título en español (obligatorio)</label><br>
+          <input type="text" id="titulo" name="title" required minlength="1" maxlength="150">
+        </p>
+        <p>
+          <label for="titulo-original">Título original (opcional)</label><br>
+          <input type="text" id="titulo-original" name="original_title" maxlength="150">
+        </p>
+        <p>
+          <label for="estreno">Fecha de estreno (obligatorio)</label><br>
+          <input type="date" id="estreno" name="release_date" required min="1888-01-01" max="2030-12-31">
+        </p>
+        <p>
+          <label for="lema">Lema o frase promocional (opcional)</label><br>
+          <input type="text" id="lema" name="tagline" maxlength="200" size="50">
+        </p>
+        <p>
+          <label for="sinopsis">Sinopsis (obligatorio)</label><br>
+          <textarea id="sinopsis" name="overview" required minlength="50" maxlength="1500" rows="6" cols="50" aria-describedby="ayuda-sinopsis"></textarea><br>
+          <small id="ayuda-sinopsis">Entre 50 y 1500 caracteres.</small>
+        </p>
+      </fieldset>
+
+      <!-- Clasificación: género y dirección -->
+      <fieldset>
+        <legend>Clasificación</legend>
+
+        <p>
+          <label for="genero">Género principal (obligatorio)</label><br>
+          <select id="genero" name="genre_id" required>
+            <option value="">Elige un género</option>
+            <option value="28">Acción</option>
+            <option value="12">Aventura</option>
+            <option value="16">Animación</option>
+            <option value="35">Comedia</option>
+            <option value="80">Crimen</option>
+            <option value="99">Documental</option>
+            <option value="18">Drama</option>
+            <option value="10751">Familia</option>
+            <option value="14">Fantasía</option>
+            <option value="36">Historia</option>
+            <option value="27">Terror</option>
+            <option value="10402">Música</option>
+            <option value="9648">Misterio</option>
+            <option value="10749">Romance</option>
+            <option value="878">Ciencia ficción</option>
+            <option value="10770">Película de TV</option>
+            <option value="53">Suspense</option>
+            <option value="10752">Bélica</option>
+            <option value="37">Western</option>
+          </select>
+        </p>
+        <p>
+          <label for="director">Director o directora (obligatorio)</label><br>
+          <input type="text" id="director" name="director" required minlength="2" maxlength="100">
+        </p>
+      </fieldset>
+
+      <!-- Ficha técnica: duración y dinero -->
+      <fieldset>
+        <legend>Ficha técnica</legend>
+
+        <p>
+          <label for="duracion">Duración en minutos (obligatorio)</label><br>
+          <input type="number" id="duracion" name="runtime" required min="1" max="600" step="1" aria-describedby="ayuda-duracion"><br>
+          <small id="ayuda-duracion">Un número entre 1 y 600.</small>
+        </p>
+        <p>
+          <label for="presupuesto">Presupuesto en dólares (opcional)</label><br>
+          <input type="number" id="presupuesto" name="budget" min="0" step="1">
+        </p>
+        <p>
+          <label for="recaudacion">Recaudación en dólares (opcional)</label><br>
+          <input type="number" id="recaudacion" name="revenue" min="0" step="1">
+        </p>
+      </fieldset>
+
+      <!-- Imagen y vídeo: enlaces externos -->
+      <fieldset>
+        <legend>Imagen y vídeo</legend>
+
+        <p>
+          <label for="cartel">Dirección de la imagen del póster (opcional)</label><br>
+          <input type="url" id="cartel" name="poster_url" maxlength="300" size="50" pattern="https://.+" placeholder="https://" aria-describedby="ayuda-cartel"><br>
+          <small id="ayuda-cartel">Tiene que empezar por https://</small>
+        </p>
+        <p>
+          <label for="trailer">Enlace al tráiler en YouTube (opcional)</label><br>
+          <input type="url" id="trailer" name="trailer_url" maxlength="300" size="50" pattern="https://(www\.)?(youtube\.com|youtu\.be)/.+" title="Un enlace de YouTube que empiece por https://" placeholder="https://www.youtube.com/watch?v=">
+        </p>
+      </fieldset>
+
+      <!-- Datos de quien propone -->
+      <fieldset>
+        <legend>Tus datos</legend>
+
+        <p>
+          <label for="nombre">Tu nombre (obligatorio)</label><br>
+          <input type="text" id="nombre" name="proposer_name" required minlength="2" maxlength="80" autocomplete="name">
+        </p>
+        <p>
+          <label for="correo">Tu correo electrónico (obligatorio)</label><br>
+          <input type="email" id="correo" name="proposer_email" required autocomplete="email">
+        </p>
+        <fieldset>
+          <legend>¿Has visto la película? (opcional)</legend>
+          <p>
+            <label><input type="radio" name="seen" value="si"> Sí</label>
+            <label><input type="radio" name="seen" value="no"> No</label>
+          </p>
+        </fieldset>
+        <p>
+          <label><input type="checkbox" id="comprobado" name="checked" value="si" required> He comprobado que la película no está ya en el catálogo (obligatorio)</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Enviar propuesta</button>
+        <button type="reset">Borrar el formulario</button>
+      </p>
+    </form>
+  </main>
+
+  <!-- Pie de página con la atribución obligatoria a TMDB -->
+  <footer>
+    <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  </footer>
+</body>
+</html>
