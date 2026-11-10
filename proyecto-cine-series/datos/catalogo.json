@@ -1,0 +1,422 @@
+{
+    "page": 1,
+    "results": [
+        {
+            "adult": false,
+            "backdrop_path": "/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+            "genre_ids": [
+                16,
+                28,
+                12,
+                18
+            ],
+            "id": 1560520,
+            "title": "Batman: El ocaso del Caballero Oscuro - Primera parte",
+            "original_language": "en",
+            "original_title": "Batman: Knightfall Part 1: Knightfall",
+            "overview": "Cuando el misterioso gigante conocido únicamente como Bane libera a toda la galería de villanos de Batman del Manicomio de Arkham, el Cruzado Encapuchado se ve llevado al límite de su resistencia física y mental.",
+            "popularity": 28.2736,
+            "poster_path": "/fXvnylD29aoKx4ai3wBlHRXMSVp.jpg",
+            "release_date": "2026-06-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.078,
+            "vote_count": 504
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+            "genre_ids": [
+                16,
+                12,
+                14,
+                28
+            ],
+            "id": 980431,
+            "title": "Avatar Aang: El último maestro del aire",
+            "original_language": "en",
+            "original_title": "Avatar Aang: The Last Airbender",
+            "overview": "Cuando el Avatar Aang, el último maestro del aire del mundo, descubre un poder ancestral que podría salvar a su cultura de la extinción, él y sus amigos se lanzan a la búsqueda de ese poder antes de que caiga en malas manos.",
+            "popularity": 49.8067,
+            "poster_path": "/gXyICsxc1amVyziopCT4yhnelNv.jpg",
+            "release_date": "2026-07-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 9.018,
+            "vote_count": 1424
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
+            "genre_ids": [
+                12,
+                16,
+                10751,
+                14
+            ],
+            "id": 1007757,
+            "title": "Intercambiados",
+            "original_language": "en",
+            "original_title": "Swapped",
+            "overview": "Una pequeña criatura del bosque intercambia el cuerpo con un majestuoso pájaro del valle, lo que los obliga a colaborar para sobrevivir a la aventura más salvaje de sus vidas.",
+            "popularity": 28.2289,
+            "poster_path": "/i89vUDwNhAEWUZSFYITSiv1RIbK.jpg",
+            "release_date": "2026-05-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.838,
+            "vote_count": 2290
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/iCML6fBe3X0y06P33bM7dyYXPKZ.jpg",
+            "genre_ids": [
+                35,
+                10749
+            ],
+            "id": 1632181,
+            "title": "Socias por accidente",
+            "original_language": "es",
+            "original_title": "Socias por accidente",
+            "overview": "Alexa, una elegante relacionista pública, y Regina, una entrenadora de carácter fuerte y espíritu independiente, llevan vidas completamente opuestas hasta que un mismo hombre entra en su historia. Tras una coincidencia inesperada, ambas descubren que fueron engañadas por la misma persona y que sus caminos están más entrelazados de lo que imaginaban. Obligadas a unir fuerzas, Alexa y Regina pasarán de la desconfianza a una alianza improbable que pondrá a prueba sus diferencias, sus decisiones y su idea de lo que significa apoyarse entre mujeres.",
+            "popularity": 10.6081,
+            "poster_path": "/sr1Yoj6XLPTWYcbDoBy67xivW4I.jpg",
+            "release_date": "2026-03-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.8,
+            "vote_count": 410
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+            "genre_ids": [
+                16,
+                28,
+                14
+            ],
+            "id": 1311031,
+            "title": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+            "original_language": "ja",
+            "original_title": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+            "overview": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
+            "popularity": 35.4452,
+            "poster_path": "/lYnhd124Fi3vVYlh6qmItxpGZXd.jpg",
+            "release_date": "2025-07-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.8,
+            "vote_count": 2379
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+            "genre_ids": [
+                80,
+                28,
+                53
+            ],
+            "id": 1621552,
+            "title": "La captura",
+            "original_language": "es",
+            "original_title": "La captura",
+            "overview": "2016, estado de Sinaloa. Dos policías mexicanos, durante un control rutinario en las últimas horas de su turno, detienen un coche robado y se encuentran cara a cara con uno de los delincuentes más peligrosos del mundo: el Chapó Guzmán, patrón del temible Cártel de Sinaloa.",
+            "popularity": 24.0025,
+            "poster_path": "/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
+            "release_date": "2026-08-21",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.771,
+            "vote_count": 978
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pNjh59JSxChQktamG3LMp9ZoQzp.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 278,
+            "title": "Cadena perpetua",
+            "original_language": "en",
+            "original_title": "The Shawshank Redemption",
+            "overview": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
+            "popularity": 47.6842,
+            "poster_path": "/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
+            "release_date": "1994-09-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.735,
+            "vote_count": 31796
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 238,
+            "title": "El padrino",
+            "original_language": "en",
+            "original_title": "The Godfather",
+            "overview": "Don Vito Corleone, conocido dentro de los círculos del hampa como \"El Padrino\", es el patriarca de una de las cinco familias que ejercen el mando de la Cosa Nostra en Nueva York (Estados Unidos) durante la década de 1940. Don Corleone tiene cuatro hijos: una chica, Connie, y tres varones; Sonny, Michael y Fredo. Cuando Vito reclina intervenir en el negocio de estupefacientes, empieza una cruenta lucha de violentos episodios entre las distintas familias del crimen organizado.",
+            "popularity": 47.6454,
+            "poster_path": "/5HlLUsmsv60cZVTzVns9ICZD6zU.jpg",
+            "release_date": "1972-03-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.689,
+            "vote_count": 23938
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+            "genre_ids": [
+                878,
+                12
+            ],
+            "id": 687163,
+            "title": "Proyecto Salvación",
+            "original_language": "en",
+            "original_title": "Project Hail Mary",
+            "overview": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+            "popularity": 2005.2215,
+            "poster_path": "/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+            "release_date": "2026-03-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.629,
+            "vote_count": 8730
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+            "genre_ids": [
+                18,
+                10749
+            ],
+            "id": 1232449,
+            "title": "Young Hearts",
+            "original_language": "nl",
+            "original_title": "Young Hearts",
+            "overview": "Elias se siente atraído por su nuevo vecino Alexander. Pronto se da cuenta de que está realmente enamorado por primera vez.",
+            "popularity": 11.3732,
+            "poster_path": "/3fTngLHmgVERMlVPeHUpyj9aUa8.jpg",
+            "release_date": "2024-10-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.603,
+            "vote_count": 334
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+            "genre_ids": [
+                10402,
+                18
+            ],
+            "id": 936075,
+            "title": "Michael",
+            "original_language": "en",
+            "original_title": "Michael",
+            "overview": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+            "popularity": 35.4494,
+            "poster_path": "/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
+            "release_date": "2026-04-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.588,
+            "vote_count": 4686
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+            "genre_ids": [
+                18
+            ],
+            "id": 389,
+            "title": "Doce hombres sin piedad",
+            "original_language": "en",
+            "original_title": "12 Angry Men",
+            "overview": "Tras escuchar todos los testimonios y valorar las pruebas presentadas, un jurado popular compuesto por doce hombres tiene que decidir, por unanimidad, si absuelve o condena a muerte a un joven acusado de haber matado a su padre. Al principio, once están completamente convencidos de su culpabilidad y se inclinan por la condena, pero el que discrepa empieza a plantear dudas razonables que, poco a poco, van resquebrajando la inicial seguridad de los demás.",
+            "popularity": 23.8043,
+            "poster_path": "/t88XfoxO5cX3f0qaSxWsBS0Lc3.jpg",
+            "release_date": "1957-04-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.577,
+            "vote_count": 10576
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/xA6AM5MvEkieZKlv1Tn3sN23I7i.jpg",
+            "genre_ids": [
+                28,
+                18,
+                10749
+            ],
+            "id": 1630423,
+            "title": "Sangre asesina",
+            "original_language": "th",
+            "original_title": "เลือดรักนักฆ่า",
+            "overview": "A una mujer le espera una bala con su nombre por culpa de su extraño grupo sanguíneo, pero encuentra cobijo en los brazos del asesino al que ama, y juntos luchan por sobrevivir.",
+            "popularity": 12.974,
+            "poster_path": "/16TvbhCP8CfiGEbxcbtQLYWO6WG.jpg",
+            "release_date": "2026-05-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.6,
+            "vote_count": 321
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+            "genre_ids": [
+                18,
+                80
+            ],
+            "id": 240,
+            "title": "El padrino II",
+            "original_language": "en",
+            "original_title": "The Godfather Part II",
+            "overview": "Continuación de la saga de los Corleone con dos historias paralelas: la elección de Michael Corleone como jefe de los negocios familiares y los orígenes del patriarca, el ya fallecido Don Vito, primero en Sicilia y luego en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de la mafia de Nueva York.",
+            "popularity": 29.7507,
+            "poster_path": "/mbry0W5PRylSUHsYzdiY2FSJwze.jpg",
+            "release_date": "1974-12-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.572,
+            "vote_count": 14584
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+            "genre_ids": [
+                18,
+                36,
+                10752
+            ],
+            "id": 424,
+            "title": "La lista de Schindler",
+            "original_language": "en",
+            "original_title": "Schindler's List",
+            "overview": "Oskar Schindler, un hombre de enorme astucia y talento para las relaciones públicas, organiza un ambicioso plan para ganarse la simpatía de los nazis. Después de la invasión de Polonia por los alemanes, consigue, gracias a sus relaciones con los nazis, la propiedad de una fábrica de Cracovia. Allí emplea a cientos de operarios judíos, cuya explotación le hace prosperar rápidamente. Su gerente, también judío, es el verdadero director en la sombra, pues Schindler no tiene el menor conocimiento industrial.",
+            "popularity": 25.8227,
+            "poster_path": "/3Ho0pXsnMxpGJWqdOi0KDNdaTkT.jpg",
+            "release_date": "1993-12-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.571,
+            "vote_count": 18160
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
+            "genre_ids": [
+                16,
+                28,
+                10749,
+                14
+            ],
+            "id": 1218925,
+            "title": "Chainsaw Man - La película: El arco de Reze",
+            "original_language": "ja",
+            "original_title": "劇場版 チェンソーマン レゼ篇",
+            "overview": "Denji trabajaba como cazador de demonios para la yakuza, tratando de saldar la deuda que había heredado de sus padres, pero la yakuza lo traicionó y lo mató. Antes de perder el conocimiento, Pochita, el perro-demonio motosierra de Denji, hizo un trato con él y le salvó la vida. Así se fusionaron, creando al imparable Chainsaw Man. Ahora, en medio de una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze irrumpe en su mundo y Denji se enfrenta a su batalla más mortífera, impulsado por el amor, en un mundo donde la supervivencia no conoce reglas.",
+            "popularity": 24.2615,
+            "poster_path": "/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
+            "release_date": "2025-09-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.5,
+            "vote_count": 1281
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+            "genre_ids": [
+                28,
+                53,
+                80
+            ],
+            "id": 155,
+            "title": "El caballero oscuro",
+            "original_language": "en",
+            "original_title": "The Dark Knight",
+            "overview": "Batman/Bruce Wayne regresa para continuar su guerra contra el crimen. Con la ayuda del teniente Jim Gordon y del Fiscal del Distrito Harvey Dent, Batman se propone destruir el crimen organizado en la ciudad de Gotham. El triunvirato demuestra su eficacia, pero, de repente, aparece Joker, un nuevo criminal que desencadena el caos y tiene aterrados a los ciudadanos.",
+            "popularity": 1112.4836,
+            "poster_path": "/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg",
+            "release_date": "2008-07-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.54,
+            "vote_count": 37268
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
+            "genre_ids": [
+                16,
+                10751,
+                14
+            ],
+            "id": 129,
+            "title": "El viaje de Chihiro",
+            "original_language": "ja",
+            "original_title": "千と千尋の神隠し",
+            "overview": "Durante el traslado de su familia a los suburbios, una niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+            "popularity": 37.5065,
+            "poster_path": "/2RcxjDykOssx4SfqshewyI9vfSl.jpg",
+            "release_date": "2001-07-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.536,
+            "vote_count": 19192
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+            "genre_ids": [
+                12,
+                14,
+                28
+            ],
+            "id": 122,
+            "title": "El señor de los anillos: El retorno del rey",
+            "original_language": "en",
+            "original_title": "The Lord of the Rings: The Return of the King",
+            "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+            "popularity": 35.5787,
+            "poster_path": "/mWuFbQrXyLk2kMBKF9TUPtDwuPx.jpg",
+            "release_date": "2003-12-17",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.506,
+            "vote_count": 27778
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+            "genre_ids": [
+                14,
+                18,
+                80
+            ],
+            "id": 497,
+            "title": "La milla verde",
+            "original_language": "en",
+            "original_title": "The Green Mile",
+            "overview": "En el sur de los Estados Unidos, en plena Depresión, Paul Edgecomb es un vigilante penitenciario a cargo de la Milla Verde, un pasillo que separa las celdas de los reclusos condenados a la silla eléctrica. Esperando su ejecución está John Coffey, un gigantesco negro acusado de asesinar brutalmente a dos hermanas de nueve años. Tras una personalidad ingenua, Coffey esconde un don sobrenatural prodigioso. A medida que transcurre la historia, Paul Edgecomb aprende que los milagros ocurren... incluso en los lugares más insospechados.",
+            "popularity": 24.6372,
+            "poster_path": "/aBQiJRxGRrX0mXFMjxyzWYFtEnf.jpg",
+            "release_date": "1999-12-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.505,
+            "vote_count": 20103
+        }
+    ],
+    "total_pages": 569,
+    "total_results": 11379
+}
