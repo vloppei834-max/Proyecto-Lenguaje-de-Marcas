@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sobre los datos · Butaca</title>
   <meta name="description" content="De dónde salen los datos de Butaca: la API de TMDB, su licencia y atribución, las peticiones realizadas y cómo se convierte el JSON en HTML.">
-  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <p><a href="index.html">Butaca</a></p>
-    <nav aria-label="Principal">
-      <ul>
+  <header class="site-header">
+    <p class="site-header__brand"><a href="index.html">Butaca</a></p>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <ul class="site-nav__list">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="catalogo.html">Catálogo</a></li>
         <li><a href="comparativa.html">Comparativa</a></li>
@@ -23,12 +23,12 @@
     </nav>
   </header>
 
-  <main id="contenido">
-    <h1>Sobre los datos</h1>
-    <p>Todo el contenido de Butaca sale de una API pública. Esta página cuenta cuál es, quién la mantiene, con qué condiciones se puede usar y cómo se ha convertido su respuesta en HTML.</p>
+  <main id="contenido" class="page-main">
+    <h1 class="page-main__title">Sobre los datos</h1>
+    <p class="page-main__intro">Todo el contenido de Butaca sale de una API pública. Esta página cuenta cuál es, quién la mantiene, con qué condiciones se puede usar y cómo se ha convertido su respuesta en HTML.</p>
 
-    <section>
-      <h2>La API</h2>
+    <section class="content-section">
+      <h2 class="content-section__title">La API</h2>
       <dl>
         <dt>Nombre</dt>
         <dd>TMDB API, versión 3 (<span lang="en">The Movie Database</span>)</dd>
@@ -43,8 +43,8 @@
       </dl>
     </section>
 
-    <section>
-      <h2>Licencia y atribución</h2>
+    <section class="content-section">
+      <h2 class="content-section__title">Licencia y atribución</h2>
       <p>TMDB permite usar su API gratis en proyectos no comerciales, siempre que se le atribuyan los datos y las imágenes. Butaca es un proyecto educativo sin ánimo de lucro. TMDB indica además que no reclama la propiedad de las imágenes ni de los datos de la API.</p>
       <p>Por eso todos los datos, los textos de las sinopsis y los pósters de este sitio se atribuyen a <a href="https://www.themoviedb.org">TMDB</a>. El aviso que exige TMDB, y que aparece en el pie de todas las páginas, es este:</p>
       <blockquote lang="en">
@@ -52,10 +52,11 @@
       </blockquote>
     </section>
 
-    <section>
-      <h2>Qué peticiones se hacen</h2>
+    <section class="content-section">
+      <h2 class="content-section__title">Qué peticiones se hacen</h2>
       <p>Las respuestas se guardaron el <time datetime="2026-11-08">8 de noviembre de 2026</time> en la carpeta <code>datos/</code>, y el contenido del sitio sale de esos archivos. En las direcciones, <code>TU_CLAVE</code> sustituye a la clave personal, que no se publica.</p>
-      <table>
+      <div class="table-scroll" role="region" aria-label="Peticiones realizadas a TMDB" tabindex="0">
+      <table class="request-table">
         <caption>Peticiones realizadas a TMDB</caption>
         <thead>
           <tr>
@@ -87,13 +88,14 @@
           </tr>
         </tbody>
       </table>
+      </div>
     </section>
 
-    <section>
-      <h2>Del JSON al HTML</h2>
+    <section class="content-section">
+      <h2 class="content-section__title">Del JSON al HTML</h2>
       <p>Un ejemplo con <cite>Cadena perpetua</cite>. Primero, un fragmento de lo que devuelve la API; después, el HTML en el que se ha convertido. Cada dato se marca según lo que significa para quien lee la página, no según cómo se ve.</p>
 
-      <h3>Fragmento del JSON</h3>
+      <h3 class="content-section__subtitle">Fragmento del JSON</h3>
       <pre><code>{
   "budget": 25000000,
   "genres": [
@@ -115,7 +117,7 @@
   "vote_count": 31797
 }</code></pre>
 
-      <h3>El HTML resultante</h3>
+      <h3 class="content-section__subtitle">El HTML resultante</h3>
       <pre><code>&lt;header&gt;
   &lt;h1&gt;Cadena perpetua&lt;/h1&gt;
   &lt;p&gt;El miedo te hace prisionero. Sólo la esperanza puede liberar.&lt;/p&gt;
@@ -152,7 +154,7 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
   </footer>
 </body>

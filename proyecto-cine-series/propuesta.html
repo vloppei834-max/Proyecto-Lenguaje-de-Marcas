@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Proponer una película · Butaca</title>
   <meta name="description" content="Formulario para proponer una película nueva para el catálogo de Butaca: título, fecha, género, duración, imagen y tráiler.">
-  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <p><a href="index.html">Butaca</a></p>
-    <nav aria-label="Principal">
-      <ul>
+  <header class="site-header">
+    <p class="site-header__brand"><a href="index.html">Butaca</a></p>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <ul class="site-nav__list">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="catalogo.html">Catálogo</a></li>
         <li><a href="comparativa.html">Comparativa</a></li>
@@ -23,43 +23,43 @@
     </nav>
   </header>
 
-  <main id="contenido">
-    <h1>Proponer una película</h1>
-    <p>¿Echas en falta alguna película? Rellena este formulario para proponerla. Los campos marcados como <strong>(obligatorio)</strong> hay que completarlos; los marcados como <strong>(opcional)</strong> puedes dejarlos vacíos. Por ahora el formulario no se envía a ningún servidor: el navegador solo comprueba que los datos sean correctos.</p>
+  <main id="contenido" class="page-main">
+    <h1 class="page-main__title">Proponer una película</h1>
+    <p class="page-main__intro">¿Echas en falta alguna película? Rellena este formulario para proponerla. Los campos marcados como <strong>(obligatorio)</strong> hay que completarlos; los marcados como <strong>(opcional)</strong> puedes dejarlos vacíos. Por ahora el formulario no se envía a ningún servidor: el navegador solo comprueba que los datos sean correctos.</p>
 
-    <form>
-      <fieldset>
-        <legend>Datos básicos</legend>
+    <form class="proposal-form">
+      <fieldset class="proposal-form__group">
+        <legend class="proposal-form__legend">Datos básicos</legend>
 
-        <p>
-          <label for="titulo">Título en español (obligatorio)</label><br>
-          <input type="text" id="titulo" name="title" required minlength="1" maxlength="150">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="titulo">Título en español (obligatorio)</label><br>
+          <input class="proposal-form__control" type="text" id="titulo" name="title" required minlength="1" maxlength="150">
         </p>
-        <p>
-          <label for="titulo-original">Título original (opcional)</label><br>
-          <input type="text" id="titulo-original" name="original_title" maxlength="150">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="titulo-original">Título original (opcional)</label><br>
+          <input class="proposal-form__control" type="text" id="titulo-original" name="original_title" maxlength="150">
         </p>
-        <p>
-          <label for="estreno">Fecha de estreno (obligatorio)</label><br>
-          <input type="date" id="estreno" name="release_date" required min="1888-01-01" max="2030-12-31">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="estreno">Fecha de estreno (obligatorio)</label><br>
+          <input class="proposal-form__control" type="date" id="estreno" name="release_date" required min="1888-01-01" max="2030-12-31">
         </p>
-        <p>
-          <label for="lema">Lema o frase promocional (opcional)</label><br>
-          <input type="text" id="lema" name="tagline" maxlength="200" size="50">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="lema">Lema o frase promocional (opcional)</label><br>
+          <input class="proposal-form__control" type="text" id="lema" name="tagline" maxlength="200" size="50">
         </p>
-        <p>
-          <label for="sinopsis">Sinopsis (obligatorio)</label><br>
-          <textarea id="sinopsis" name="overview" required minlength="50" maxlength="1500" rows="6" cols="50" aria-describedby="ayuda-sinopsis"></textarea><br>
-          <small id="ayuda-sinopsis">Entre 50 y 1500 caracteres.</small>
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="sinopsis">Sinopsis (obligatorio)</label><br>
+          <textarea class="proposal-form__control" id="sinopsis" name="overview" required minlength="50" maxlength="1500" rows="6" cols="50" aria-describedby="ayuda-sinopsis"></textarea><br>
+          <small class="proposal-form__help" id="ayuda-sinopsis">Entre 50 y 1500 caracteres.</small>
         </p>
       </fieldset>
 
-      <fieldset>
-        <legend>Clasificación</legend>
+      <fieldset class="proposal-form__group">
+        <legend class="proposal-form__legend">Clasificación</legend>
 
-        <p>
-          <label for="genero">Género principal (obligatorio)</label><br>
-          <select id="genero" name="genre_id" required>
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="genero">Género principal (obligatorio)</label><br>
+          <select class="proposal-form__control" id="genero" name="genre_id" required>
             <option value="">Elige un género</option>
             <option value="28">Acción</option>
             <option value="12">Aventura</option>
@@ -82,75 +82,75 @@
             <option value="37">Western</option>
           </select>
         </p>
-        <p>
-          <label for="director">Director o directora (obligatorio)</label><br>
-          <input type="text" id="director" name="director" required minlength="2" maxlength="100">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="director">Director o directora (obligatorio)</label><br>
+          <input class="proposal-form__control" type="text" id="director" name="director" required minlength="2" maxlength="100">
         </p>
       </fieldset>
 
-      <fieldset>
-        <legend>Ficha técnica</legend>
+      <fieldset class="proposal-form__group">
+        <legend class="proposal-form__legend">Ficha técnica</legend>
 
-        <p>
-          <label for="duracion">Duración en minutos (obligatorio)</label><br>
-          <input type="number" id="duracion" name="runtime" required min="1" max="600" step="1" aria-describedby="ayuda-duracion"><br>
-          <small id="ayuda-duracion">Un número entre 1 y 600.</small>
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="duracion">Duración en minutos (obligatorio)</label><br>
+          <input class="proposal-form__control" type="number" id="duracion" name="runtime" required min="1" max="600" step="1" aria-describedby="ayuda-duracion"><br>
+          <small class="proposal-form__help" id="ayuda-duracion">Un número entre 1 y 600.</small>
         </p>
-        <p>
-          <label for="presupuesto">Presupuesto en dólares (opcional)</label><br>
-          <input type="number" id="presupuesto" name="budget" min="0" step="1">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="presupuesto">Presupuesto en dólares (opcional)</label><br>
+          <input class="proposal-form__control" type="number" id="presupuesto" name="budget" min="0" step="1">
         </p>
-        <p>
-          <label for="recaudacion">Recaudación en dólares (opcional)</label><br>
-          <input type="number" id="recaudacion" name="revenue" min="0" step="1">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="recaudacion">Recaudación en dólares (opcional)</label><br>
+          <input class="proposal-form__control" type="number" id="recaudacion" name="revenue" min="0" step="1">
         </p>
       </fieldset>
 
-      <fieldset>
-        <legend>Imagen y vídeo</legend>
+      <fieldset class="proposal-form__group">
+        <legend class="proposal-form__legend">Imagen y vídeo</legend>
 
-        <p>
-          <label for="cartel">Dirección de la imagen del póster (opcional)</label><br>
-          <input type="url" id="cartel" name="poster_url" maxlength="300" size="50" pattern="https://.+" placeholder="https://" aria-describedby="ayuda-cartel"><br>
-          <small id="ayuda-cartel">Tiene que empezar por https://</small>
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="cartel">Dirección de la imagen del póster (opcional)</label><br>
+          <input class="proposal-form__control" type="url" id="cartel" name="poster_url" maxlength="300" size="50" pattern="https://.+" placeholder="https://" aria-describedby="ayuda-cartel"><br>
+          <small class="proposal-form__help" id="ayuda-cartel">Tiene que empezar por https://</small>
         </p>
-        <p>
-          <label for="trailer">Enlace al tráiler en YouTube (opcional)</label><br>
-          <input type="url" id="trailer" name="trailer_url" maxlength="300" size="50" pattern="https://(www\.)?(youtube\.com|youtu\.be)/.+" title="Un enlace de YouTube que empiece por https://" placeholder="https://www.youtube.com/watch?v=">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="trailer">Enlace al tráiler en YouTube (opcional)</label><br>
+          <input class="proposal-form__control" type="url" id="trailer" name="trailer_url" maxlength="300" size="50" pattern="https://(www\.)?(youtube\.com|youtu\.be)/.+" title="Un enlace de YouTube que empiece por https://" placeholder="https://www.youtube.com/watch?v=">
         </p>
       </fieldset>
 
-      <fieldset>
-        <legend>Tus datos</legend>
+      <fieldset class="proposal-form__group">
+        <legend class="proposal-form__legend">Tus datos</legend>
 
-        <p>
-          <label for="nombre">Tu nombre (obligatorio)</label><br>
-          <input type="text" id="nombre" name="proposer_name" required minlength="2" maxlength="80" autocomplete="name">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="nombre">Tu nombre (obligatorio)</label><br>
+          <input class="proposal-form__control" type="text" id="nombre" name="proposer_name" required minlength="2" maxlength="80" autocomplete="name">
         </p>
-        <p>
-          <label for="correo">Tu correo electrónico (obligatorio)</label><br>
-          <input type="email" id="correo" name="proposer_email" required autocomplete="email">
+        <p class="proposal-form__field">
+          <label class="proposal-form__label" for="correo">Tu correo electrónico (obligatorio)</label><br>
+          <input class="proposal-form__control" type="email" id="correo" name="proposer_email" required autocomplete="email">
         </p>
-        <fieldset>
-          <legend>¿Has visto la película? (opcional)</legend>
-          <p>
-            <label><input type="radio" name="seen" value="si"> Sí</label>
-            <label><input type="radio" name="seen" value="no"> No</label>
+        <fieldset class="proposal-form__choice-group">
+          <legend class="proposal-form__legend">¿Has visto la película? (opcional)</legend>
+          <p class="proposal-form__field">
+            <label class="proposal-form__label"><input class="proposal-form__control" type="radio" name="seen" value="si"> Sí</label>
+            <label class="proposal-form__label"><input class="proposal-form__control" type="radio" name="seen" value="no"> No</label>
           </p>
         </fieldset>
-        <p>
-          <label><input type="checkbox" id="comprobado" name="checked" value="si" required> He comprobado que la película no está ya en el catálogo (obligatorio)</label>
+        <p class="proposal-form__field">
+          <label class="proposal-form__label"><input class="proposal-form__control" type="checkbox" id="comprobado" name="checked" value="si" required> He comprobado que la película no está ya en el catálogo (obligatorio)</label>
         </p>
       </fieldset>
 
-      <p>
-        <button type="submit">Enviar propuesta</button>
-        <button type="reset">Borrar el formulario</button>
+      <p class="proposal-form__actions">
+        <button class="proposal-form__button" type="submit">Enviar propuesta</button>
+        <button class="proposal-form__button proposal-form__button--secondary" type="reset">Borrar el formulario</button>
       </p>
     </form>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
   </footer>
 </body>

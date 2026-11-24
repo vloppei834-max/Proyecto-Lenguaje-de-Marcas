@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Comparativa · Butaca</title>
   <meta name="description" content="Tabla comparativa de ocho películas de Butaca: duración, presupuesto, recaudación y nota en TMDB.">
-  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <p><a href="index.html">Butaca</a></p>
-    <nav aria-label="Principal">
-      <ul>
+  <header class="site-header">
+    <p class="site-header__brand"><a href="index.html">Butaca</a></p>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <ul class="site-nav__list">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="catalogo.html">Catálogo</a></li>
         <li><a href="comparativa.html" aria-current="page">Comparativa</a></li>
@@ -23,11 +23,12 @@
     </nav>
   </header>
 
-  <main id="contenido">
-    <h1>Comparativa de películas</h1>
-    <p>Ocho películas de Butaca frente a frente, ordenadas por año de estreno. La última fila de la tabla es la media de las ocho.</p>
+  <main id="contenido" class="page-main">
+    <h1 class="page-main__title">Comparativa de películas</h1>
+    <p class="page-main__intro">Ocho películas de Butaca frente a frente, ordenadas por año de estreno. La última fila de la tabla es la media de las ocho.</p>
 
-    <table>
+    <div class="table-scroll" role="region" aria-label="Comparativa de películas" tabindex="0">
+    <table class="comparison-table">
       <caption>Comparativa de ocho películas: estreno, duración, presupuesto, recaudación y nota en TMDB</caption>
       <thead>
         <tr>
@@ -125,9 +126,10 @@
         </tr>
       </tfoot>
     </table>
+    </div>
 
-    <section>
-      <h2>Qué se ve en la tabla</h2>
+    <section class="content-section">
+      <h2 class="content-section__title">Qué se ve en la tabla</h2>
       <ul>
         <li>La más larga es <cite>El señor de los anillos: El retorno del rey</cite>, con 202 minutos.</li>
         <li>La mejor nota es la de <cite>Cadena perpetua</cite>: 8,7 sobre 10.</li>
@@ -137,7 +139,7 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
   </footer>
 </body>

@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Catálogo · Butaca</title>
   <meta name="description" content="Catálogo de Butaca: películas mejor valoradas de TMDB agrupadas por género, con año de estreno y nota.">
-  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <p><a href="index.html">Butaca</a></p>
-    <nav aria-label="Principal">
-      <ul>
+  <header class="site-header">
+    <p class="site-header__brand"><a href="index.html">Butaca</a></p>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <ul class="site-nav__list">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
         <li><a href="comparativa.html">Comparativa</a></li>
@@ -23,17 +23,17 @@
     </nav>
   </header>
 
-  <main id="contenido">
-    <h1>Catálogo de películas</h1>
-    <p>Trece películas de las mejor valoradas en TMDB, agrupadas por su género principal, que es el primero que indica la API. Solo tres de ellas tienen ficha propia por ahora.</p>
+  <main id="contenido" class="page-main">
+    <h1 class="page-main__title">Catálogo de películas</h1>
+    <p class="page-main__intro">Trece películas de las mejor valoradas en TMDB, agrupadas por su género principal, que es el primero que indica la API. Solo tres de ellas tienen ficha propia por ahora.</p>
 
-    <section>
-      <h2>Drama</h2>
+    <section class="movie-grid">
+      <h2 class="movie-grid__heading">Drama</h2>
 
-      <article>
-        <h3><a href="fichas/cadena-perpetua.html">Cadena perpetua</a></h3>
-        <img src="assets/img/poster-278.jpg" alt="Póster de Cadena perpetua, drama carcelario sobre la amistad y la esperanza" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title"><a href="fichas/cadena-perpetua.html">Cadena perpetua</a></h3>
+        <img class="movie-grid__image" src="assets/img/poster-278.jpg" alt="Póster de Cadena perpetua, drama carcelario sobre la amistad y la esperanza" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="1994-09-23">1994</time></dd>
           <dt>Géneros</dt>
@@ -43,10 +43,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3><a href="fichas/el-padrino.html">El padrino</a></h3>
-        <img src="assets/img/poster-238.jpg" alt="Póster de El padrino, saga de una familia mafiosa en la Nueva York de los años cuarenta" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title"><a href="fichas/el-padrino.html">El padrino</a></h3>
+        <img class="movie-grid__image" src="assets/img/poster-238.jpg" alt="Póster de El padrino, saga de una familia mafiosa en la Nueva York de los años cuarenta" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="1972-03-14">1972</time></dd>
           <dt>Géneros</dt>
@@ -56,10 +56,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3>Doce hombres sin piedad</h3>
-        <img src="assets/img/poster-389.jpg" alt="Póster de Doce hombres sin piedad, drama judicial sobre un jurado que debate un veredicto" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">Doce hombres sin piedad</h3>
+        <img class="movie-grid__image" src="assets/img/poster-389.jpg" alt="Póster de Doce hombres sin piedad, drama judicial sobre un jurado que debate un veredicto" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="1957-04-10">1957</time></dd>
           <dt>Géneros</dt>
@@ -69,10 +69,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3>El padrino II</h3>
-        <img src="assets/img/poster-240.jpg" alt="Póster de El padrino II, continuación de la saga de la familia Corleone" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">El padrino II</h3>
+        <img class="movie-grid__image" src="assets/img/poster-240.jpg" alt="Póster de El padrino II, continuación de la saga de la familia Corleone" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="1974-12-20">1974</time></dd>
           <dt>Géneros</dt>
@@ -82,10 +82,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3>La lista de Schindler</h3>
-        <img src="assets/img/poster-424.jpg" alt="Póster de La lista de Schindler, drama histórico ambientado en la Polonia ocupada por los nazis" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">La lista de Schindler</h3>
+        <img class="movie-grid__image" src="assets/img/poster-424.jpg" alt="Póster de La lista de Schindler, drama histórico ambientado en la Polonia ocupada por los nazis" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="1993-12-15">1993</time></dd>
           <dt>Géneros</dt>
@@ -96,13 +96,13 @@
       </article>
     </section>
 
-    <section>
-      <h2>Animación</h2>
+    <section class="movie-grid">
+      <h2 class="movie-grid__heading">Animación</h2>
 
-      <article>
-        <h3>Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita</h3>
-        <img src="assets/img/poster-1311031.jpg" alt="Póster de Guardianes de la noche: La fortaleza infinita, animación japonesa de cazadores de demonios" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita</h3>
+        <img class="movie-grid__image" src="assets/img/poster-1311031.jpg" alt="Póster de Guardianes de la noche: La fortaleza infinita, animación japonesa de cazadores de demonios" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="2025-07-18">2025</time></dd>
           <dt>Géneros</dt>
@@ -112,10 +112,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3><a href="fichas/el-viaje-de-chihiro.html">El viaje de Chihiro</a></h3>
-        <img src="assets/img/poster-129.jpg" alt="Póster de El viaje de Chihiro, animación japonesa de Hayao Miyazaki" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title"><a href="fichas/el-viaje-de-chihiro.html">El viaje de Chihiro</a></h3>
+        <img class="movie-grid__image" src="assets/img/poster-129.jpg" alt="Póster de El viaje de Chihiro, animación japonesa de Hayao Miyazaki" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="2001-07-20">2001</time></dd>
           <dt>Géneros</dt>
@@ -125,10 +125,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3>Chainsaw Man - La película: El arco de Reze</h3>
-        <img src="assets/img/poster-1218925.jpg" alt="Póster de Chainsaw Man: El arco de Reze, animación japonesa de acción y demonios" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">Chainsaw Man - La película: El arco de Reze</h3>
+        <img class="movie-grid__image" src="assets/img/poster-1218925.jpg" alt="Póster de Chainsaw Man: El arco de Reze, animación japonesa de acción y demonios" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="2025-09-19">2025</time></dd>
           <dt>Géneros</dt>
@@ -139,13 +139,13 @@
       </article>
     </section>
 
-    <section>
-      <h2>Acción</h2>
+    <section class="movie-grid">
+      <h2 class="movie-grid__heading">Acción</h2>
 
-      <article>
-        <h3>Sangre asesina</h3>
-        <img src="assets/img/poster-1630423.jpg" alt="Póster de Sangre asesina, película tailandesa de acción y romance" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">Sangre asesina</h3>
+        <img class="movie-grid__image" src="assets/img/poster-1630423.jpg" alt="Póster de Sangre asesina, película tailandesa de acción y romance" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="2026-05-06">2026</time></dd>
           <dt>Géneros</dt>
@@ -155,10 +155,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3>El caballero oscuro</h3>
-        <img src="assets/img/poster-155.jpg" alt="Póster de El caballero oscuro, Batman frente al Joker en Gotham" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">El caballero oscuro</h3>
+        <img class="movie-grid__image" src="assets/img/poster-155.jpg" alt="Póster de El caballero oscuro, Batman frente al Joker en Gotham" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="2008-07-16">2008</time></dd>
           <dt>Géneros</dt>
@@ -169,13 +169,13 @@
       </article>
     </section>
 
-    <section>
-      <h2>Aventura</h2>
+    <section class="movie-grid">
+      <h2 class="movie-grid__heading">Aventura</h2>
 
-      <article>
-        <h3>Intercambiados</h3>
-        <img src="assets/img/poster-1007757.jpg" alt="Póster de Intercambiados, aventura animada de una criatura del bosque y un pájaro que cambian de cuerpo" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">Intercambiados</h3>
+        <img class="movie-grid__image" src="assets/img/poster-1007757.jpg" alt="Póster de Intercambiados, aventura animada de una criatura del bosque y un pájaro que cambian de cuerpo" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="2026-05-01">2026</time></dd>
           <dt>Géneros</dt>
@@ -185,10 +185,10 @@
         </dl>
       </article>
 
-      <article>
-        <h3>El señor de los anillos: El retorno del rey</h3>
-        <img src="assets/img/poster-122.jpg" alt="Póster de El señor de los anillos: El retorno del rey, última batalla por la Tierra Media" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">El señor de los anillos: El retorno del rey</h3>
+        <img class="movie-grid__image" src="assets/img/poster-122.jpg" alt="Póster de El señor de los anillos: El retorno del rey, última batalla por la Tierra Media" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="2003-12-17">2003</time></dd>
           <dt>Géneros</dt>
@@ -199,13 +199,13 @@
       </article>
     </section>
 
-    <section>
-      <h2>Fantasía</h2>
+    <section class="movie-grid">
+      <h2 class="movie-grid__heading">Fantasía</h2>
 
-      <article>
-        <h3>La milla verde</h3>
-        <img src="assets/img/poster-497.jpg" alt="Póster de La milla verde, drama carcelario con un toque sobrenatural" width="500" height="750">
-        <dl>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title">La milla verde</h3>
+        <img class="movie-grid__image" src="assets/img/poster-497.jpg" alt="Póster de La milla verde, drama carcelario con un toque sobrenatural" width="500" height="750">
+        <dl class="movie-grid__details">
           <dt>Estreno</dt>
           <dd><time datetime="1999-12-10">1999</time></dd>
           <dt>Géneros</dt>
@@ -217,7 +217,7 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
   </footer>
 </body>

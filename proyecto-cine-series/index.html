@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Butaca · Las películas mejor valoradas</title>
   <meta name="description" content="Butaca es un catálogo de las películas mejor valoradas de TMDB, con fichas, comparativa y un formulario para proponer títulos.">
-  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <p><a href="index.html">Butaca</a></p>
-    <nav aria-label="Principal">
-      <ul>
+  <header class="site-header">
+    <p class="site-header__brand"><a href="index.html">Butaca</a></p>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <ul class="site-nav__list">
         <li><a href="index.html" aria-current="page">Inicio</a></li>
         <li><a href="catalogo.html">Catálogo</a></li>
         <li><a href="comparativa.html">Comparativa</a></li>
@@ -23,55 +23,55 @@
     </nav>
   </header>
 
-  <main id="contenido">
-    <h1>Butaca: las películas mejor valoradas</h1>
+  <main id="contenido" class="page-main">
+    <h1 class="page-main__title">Butaca: las películas mejor valoradas</h1>
 
-    <section>
-      <h2>Qué es Butaca</h2>
+    <section class="content-section">
+      <h2 class="content-section__title">Qué es Butaca</h2>
       <p>Butaca es un catálogo de cine con las películas mejor valoradas por el público. Puedes recorrer el catálogo por géneros, leer la ficha de cada película y comparar sus datos en una tabla.</p>
     </section>
 
-    <section>
-      <h2>Películas destacadas</h2>
+    <section class="movie-grid">
+      <h2 class="movie-grid__heading">Películas destacadas</h2>
 
-      <article>
-        <h3><a href="fichas/cadena-perpetua.html">Cadena perpetua</a></h3>
-        <figure>
-          <img src="assets/img/poster-278.jpg" alt="Póster oficial de Cadena perpetua, drama carcelario sobre la amistad y la esperanza" width="500" height="750">
-          <figcaption>Cadena perpetua (<time datetime="1994-09-23">1994</time>)</figcaption>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title"><a href="fichas/cadena-perpetua.html">Cadena perpetua</a></h3>
+        <figure class="movie-grid__poster">
+          <img class="movie-grid__image" src="assets/img/poster-278.jpg" alt="Póster oficial de Cadena perpetua, drama carcelario sobre la amistad y la esperanza" width="500" height="750">
+          <figcaption class="movie-grid__caption">Cadena perpetua (<time datetime="1994-09-23">1994</time>)</figcaption>
         </figure>
         <p>Drama, Crimen</p>
         <p>El miedo te hace prisionero. Sólo la esperanza puede liberar.</p>
       </article>
 
-      <article>
-        <h3><a href="fichas/el-padrino.html">El padrino</a></h3>
-        <figure>
-          <img src="assets/img/poster-238.jpg" alt="Póster oficial de El padrino, la historia de una familia mafiosa en la Nueva York de los años cuarenta" width="500" height="750">
-          <figcaption>El padrino (<time datetime="1972-03-14">1972</time>)</figcaption>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title"><a href="fichas/el-padrino.html">El padrino</a></h3>
+        <figure class="movie-grid__poster">
+          <img class="movie-grid__image" src="assets/img/poster-238.jpg" alt="Póster oficial de El padrino, la historia de una familia mafiosa en la Nueva York de los años cuarenta" width="500" height="750">
+          <figcaption class="movie-grid__caption">El padrino (<time datetime="1972-03-14">1972</time>)</figcaption>
         </figure>
         <p>Drama, Crimen</p>
         <p>Una oferta que no podrás rechazar</p>
       </article>
 
-      <article>
-        <h3><a href="fichas/el-viaje-de-chihiro.html">El viaje de Chihiro</a></h3>
-        <figure>
-          <img src="assets/img/poster-129.jpg" alt="Póster oficial de El viaje de Chihiro, película de animación japonesa de Hayao Miyazaki" width="500" height="750">
-          <figcaption>El viaje de Chihiro (<time datetime="2001-07-20">2001</time>)</figcaption>
+      <article class="movie-grid__card">
+        <h3 class="movie-grid__title"><a href="fichas/el-viaje-de-chihiro.html">El viaje de Chihiro</a></h3>
+        <figure class="movie-grid__poster">
+          <img class="movie-grid__image" src="assets/img/poster-129.jpg" alt="Póster oficial de El viaje de Chihiro, película de animación japonesa de Hayao Miyazaki" width="500" height="750">
+          <figcaption class="movie-grid__caption">El viaje de Chihiro (<time datetime="2001-07-20">2001</time>)</figcaption>
         </figure>
         <p>Animación, Familia, Fantasía</p>
         <p>El túnel llevó a Chihiro a una ciudad misteriosa...</p>
       </article>
     </section>
 
-    <section>
-      <h2>De dónde salen los datos</h2>
+    <section class="content-section">
+      <h2 class="content-section__title">De dónde salen los datos</h2>
       <p>Los datos y los pósters proceden de la API de <a href="https://www.themoviedb.org">The Movie Database (TMDB)</a>. En la página <a href="sobre-los-datos.html">Sobre los datos</a> se explica qué peticiones se hacen y cómo se convierte la respuesta en HTML.</p>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
   </footer>
 </body>

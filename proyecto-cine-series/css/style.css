@@ -3,8 +3,8 @@
     padding:0;
     box-sizing: border-box;
 }
-
-header{
+/* index */
+header.c{
     background-color: #000;
     color: #fff;
     display: flex;

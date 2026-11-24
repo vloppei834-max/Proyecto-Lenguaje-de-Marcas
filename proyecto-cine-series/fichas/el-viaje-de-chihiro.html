@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>El viaje de Chihiro (2001) · Butaca</title>
   <meta name="description" content="Ficha de El viaje de Chihiro (2001): sinopsis, datos, reparto y tráiler.">
-  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <p><a href="../index.html">Butaca</a></p>
-    <nav aria-label="Principal">
-      <ul>
+  <header class="site-header">
+    <p class="site-header__brand"><a href="../index.html">Butaca</a></p>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <ul class="site-nav__list">
         <li><a href="../index.html">Inicio</a></li>
         <li><a href="../catalogo.html">Catálogo</a></li>
         <li><a href="../comparativa.html">Comparativa</a></li>
@@ -23,34 +23,34 @@
     </nav>
   </header>
 
-  <nav aria-label="Ruta de navegación">
-    <ol>
+  <nav class="breadcrumb" aria-label="Ruta de navegación">
+    <ol class="breadcrumb__list">
       <li><a href="../index.html">Inicio</a></li>
       <li><a href="../catalogo.html">Catálogo</a></li>
       <li aria-current="page">El viaje de Chihiro</li>
     </ol>
   </nav>
 
-  <main id="contenido">
-    <article>
-      <header>
-        <h1>El viaje de Chihiro</h1>
-        <p>El túnel llevó a Chihiro a una ciudad misteriosa...</p>
+  <main id="contenido" class="page-main">
+    <article class="movie-detail">
+      <header class="movie-detail__header">
+        <h1 class="movie-detail__title">El viaje de Chihiro</h1>
+        <p class="movie-detail__tagline">El túnel llevó a Chihiro a una ciudad misteriosa...</p>
       </header>
 
-      <figure>
+      <figure class="movie-detail__poster">
         <img src="../assets/img/poster-129.jpg" alt="Póster oficial de El viaje de Chihiro, película de animación japonesa de Hayao Miyazaki" width="500" height="750">
         <figcaption>El viaje de Chihiro (2001). Imagen de TMDB.</figcaption>
       </figure>
 
-      <section>
-        <h2>Sinopsis</h2>
+      <section class="movie-detail__section">
+        <h2 class="movie-detail__section-title">Sinopsis</h2>
         <p>Durante el traslado de su familia a los suburbios, una niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.</p>
       </section>
 
-      <section>
-        <h2>Datos de la película</h2>
-        <dl>
+      <section class="movie-detail__section">
+        <h2 class="movie-detail__section-title">Datos de la película</h2>
+        <dl class="movie-detail__facts">
           <dt>Título original</dt>
           <dd><span lang="ja">千と千尋の神隠し</span></dd>
           <dt>Estreno</dt>
@@ -82,10 +82,10 @@
         </dl>
       </section>
 
-      <section>
-        <h2>Reparto principal</h2>
+      <section class="movie-detail__section">
+        <h2 class="movie-detail__section-title">Reparto principal</h2>
         <p>Actor o actriz y personaje que interpreta.</p>
-        <dl>
+        <dl class="movie-detail__cast">
           <dt>Rumi Hiiragi</dt>
           <dd lang="en">Chihiro (voice)</dd>
           <dt>Miyu Irino</dt>
@@ -101,14 +101,14 @@
         </dl>
       </section>
 
-      <section>
-        <h2>Tráiler</h2>
-        <iframe src="https://www.youtube-nocookie.com/embed/5Fgq4Osh6XQ" title="Tráiler de El viaje de Chihiro en español" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <section class="movie-detail__section">
+        <h2 class="movie-detail__section-title">Tráiler</h2>
+        <iframe class="movie-detail__video" src="https://www.youtube-nocookie.com/embed/5Fgq4Osh6XQ" title="Tráiler de El viaje de Chihiro en español" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         <p>Si el vídeo no se reproduce, puedes <a href="https://www.youtube.com/watch?v=5Fgq4Osh6XQ">verlo directamente en YouTube</a>.</p>
       </section>
 
-      <section>
-        <h2>Más información</h2>
+      <section class="movie-detail__section">
+        <h2 class="movie-detail__section-title">Más información</h2>
         <ul>
           <li><a href="https://www.imdb.com/title/tt0245429/">El viaje de Chihiro en IMDb</a></li>
           <li><a href="https://www.themoviedb.org/movie/129">El viaje de Chihiro en TMDB</a></li>
@@ -119,7 +119,7 @@
     <p><a href="../catalogo.html">Volver al catálogo</a></p>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
   </footer>
 </body>
