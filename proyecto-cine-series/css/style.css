@@ -180,3 +180,41 @@ a:focus-visible {
   border-radius: 0.35rem;
   white-space: pre;
 }
+
+@media (max-width: 760px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .site-nav__list {
+    gap: 0.25rem 0.8rem;
+  }
+
+  .content-section dl,
+  .movie-detail__facts,
+  .movie-detail__cast {
+    grid-template-columns: 1fr;
+  }
+
+  .content-section dd,
+  .movie-detail__facts dd,
+  .movie-detail__cast dd {
+    margin-bottom: 0.5rem;
+  }
+
+  .movie-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-detail__poster,
+  .movie-detail__section {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .movie-detail__poster {
+    max-width: 330px;
+  }
+}
