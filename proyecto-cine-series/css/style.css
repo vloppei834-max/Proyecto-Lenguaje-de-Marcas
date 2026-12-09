@@ -22,3 +22,28 @@ body {
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
 }
+
+img,
+iframe {
+  max-width: 100%;
+}
+
+a {
+  color: var(--color-accent-dark);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--color-accent);
+}
+
+.saltar-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 10;
+  padding: 0.7rem 1rem;
+  color: #fff;
+  background: var(--color-accent-dark);
+  border-radius: 0 0 0.35rem 0.35rem;
+}
