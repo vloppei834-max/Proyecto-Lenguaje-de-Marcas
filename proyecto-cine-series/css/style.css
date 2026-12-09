@@ -1,23 +1,24 @@
-*{
-    margin: 0;
-    padding:0;
-    box-sizing: border-box;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
-/* index */
-header.c{
-    background-color: #000;
-    color: #fff;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 20px;
+
+:root {
+  --color-ink: #18202a;
+  --color-muted: #657181;
+  --color-accent: #b53232;
+  --color-accent-dark: #822121;
+  --color-background: #f3efe7;
+  --color-surface: #fff;
+  --color-border: #ddd5c7;
 }
-main{
-    padding: 20px;
-}
-footer{
-    background-color: #000;
-    color: #fff;
-    text-align: center;
-    padding: 10px 20px;
+
+body {
+  margin: 0;
+  min-width: 280px;
+  color: var(--color-ink);
+  background: var(--color-background);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
 }
