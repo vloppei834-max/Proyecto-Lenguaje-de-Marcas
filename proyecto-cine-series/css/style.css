@@ -71,3 +71,51 @@ a:focus-visible {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+
+.site-header__brand a,
+.site-nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a[aria-current="page"] {
+  border-bottom-color: #fff;
+}
+
+
+.page-main {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 3.5rem;
+}
+
+.page-main__title {
+  margin: 0 0 0.5rem;
+  color: #111820;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.page-main__intro {
+  max-width: 850px;
+  margin: 0 0 2rem;
+  color: var(--color-muted);
+  font-size: 1.1rem;
+}
