@@ -47,3 +47,27 @@ a:focus-visible {
   background: var(--color-accent-dark);
   border-radius: 0 0 0.35rem 0.35rem;
 }
+
+.saltar-link:focus {
+  top: 0;
+  color: #fff;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1rem clamp(1rem, 4vw, 4rem);
+  color: #fff;
+  background: #111820;
+  border-bottom: 4px solid var(--color-accent);
+}
+
+.site-header__brand {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
