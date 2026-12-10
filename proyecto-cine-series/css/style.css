@@ -251,6 +251,67 @@ a:focus-visible {
   font-size: 0.92rem;
 }
 
+.table-scroll {
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 1px solid var(--color-border);
+  border-radius: 0.35rem;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.comparison-table,
+.request-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  font-size: 0.92rem;
+}
+
+.comparison-table {
+  min-width: 850px;
+}
+
+.request-table {
+  min-width: 720px;
+}
+
+.comparison-table caption,
+.request-table caption {
+  padding: 1rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.comparison-table th,
+.comparison-table td,
+.request-table th,
+.request-table td {
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.comparison-table thead th,
+.request-table thead th {
+  color: #fff;
+  background: #29333f;
+}
+
+.comparison-table tbody tr:nth-child(even),
+.request-table tbody tr:nth-child(even) {
+  background: #f7f4ed;
+}
+
+.comparison-table tfoot {
+  font-weight: 700;
+  background: #ece5d8;
+}
+
 /* Adaptaciones para pantallas pequeñas */
 @media (max-width: 760px) {
   .site-header {
@@ -312,5 +373,14 @@ a:focus-visible {
 
   .content-section blockquote {
     background: #252f3b;
+  }
+
+  .comparison-table tbody tr:nth-child(even),
+  .request-table tbody tr:nth-child(even) {
+    background: #222c38;
+  }
+
+  .comparison-table tfoot {
+    background: #2a3542;
   }
 }
