@@ -5,6 +5,7 @@
 }
 
 :root {
+  color-scheme: light;
   --color-ink: #18202a;
   --color-muted: #657181;
   --color-accent: #b53232;
@@ -181,6 +182,7 @@ a:focus-visible {
   white-space: pre;
 }
 
+/* Adaptaciones para pantallas pequeñas */
 @media (max-width: 760px) {
   .site-header {
     align-items: flex-start;
@@ -216,5 +218,30 @@ a:focus-visible {
 
   .movie-detail__poster {
     max-width: 330px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-ink: #e8edf3;
+    --color-muted: #abb5c1;
+    --color-accent: #e36a6a;
+    --color-accent-dark: #f08a8a;
+    --color-background: #111820;
+    --color-surface: #1b2430;
+    --color-border: #3a4654;
+  }
+
+  .page-main__title {
+    color: #f5f7fa;
+  }
+
+  .content-section {
+    box-shadow: 0 8px 24px rgb(0 0 0 / 25%);
+  }
+
+  .content-section blockquote {
+    background: #252f3b;
   }
 }
