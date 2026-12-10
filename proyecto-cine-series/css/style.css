@@ -312,6 +312,108 @@ a:focus-visible {
   background: #ece5d8;
 }
 
+.proposal-form {
+  max-width: 850px;
+}
+
+.proposal-form__group,
+.proposal-form__choice-group {
+  margin: 0 0 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+}
+
+.proposal-form__legend {
+  padding: 0 0.5rem;
+  font-weight: 700;
+  color: var(--color-accent-dark);
+}
+
+.proposal-form__field {
+  margin: 0 0 1rem;
+}
+
+.proposal-form__field:last-child {
+  margin-bottom: 0;
+}
+
+.proposal-form__label {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.proposal-form__control {
+  width: min(100%, 480px);
+  min-height: 2.5rem;
+  padding: 0.55rem 0.7rem;
+  color: var(--color-ink);
+  background: #fff;
+  border: 1px solid #aaa79e;
+  border-radius: 0.25rem;
+  font: inherit;
+}
+
+textarea.proposal-form__control {
+  height: auto;
+  resize: vertical;
+}
+
+input[type="radio"].proposal-form__control,
+input[type="checkbox"].proposal-form__control {
+  width: auto;
+  min-height: auto;
+  margin-right: 0.35rem;
+  accent-color: var(--color-accent);
+}
+
+.proposal-form__control:focus {
+  outline: 3px solid rgb(181 50 50 / 25%);
+  border-color: var(--color-accent);
+}
+
+.proposal-form__help {
+  display: block;
+  color: var(--color-muted);
+}
+
+.proposal-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.proposal-form__button {
+  min-height: 2.75rem;
+  padding: 0.65rem 1.2rem;
+  color: #fff;
+  background: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  border-radius: 0.35rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.proposal-form__button:hover,
+.proposal-form__button:focus-visible {
+  background: var(--color-accent-dark);
+  border-color: var(--color-accent-dark);
+}
+
+.proposal-form__button--secondary {
+  color: var(--color-accent-dark);
+  background: transparent;
+}
+
+.proposal-form__button--secondary:hover,
+.proposal-form__button--secondary:focus-visible {
+  color: #fff;
+}
+
 /* Adaptaciones para pantallas pequeñas */
 @media (max-width: 760px) {
   .site-header {
@@ -382,5 +484,27 @@ a:focus-visible {
 
   .comparison-table tfoot {
     background: #2a3542;
+  }
+
+  .proposal-form__control {
+    background: #1b2430;
+    border-color: #4a5765;
+  }
+
+  .proposal-form__control:focus {
+    outline-color: rgb(227 106 106 / 45%);
+  }
+
+  .proposal-form__button {
+    color: #111820;
+  }
+
+  .proposal-form__button--secondary {
+    color: var(--color-accent-dark);
+  }
+
+  .proposal-form__button--secondary:hover,
+  .proposal-form__button--secondary:focus-visible {
+    color: #111820;
   }
 }
