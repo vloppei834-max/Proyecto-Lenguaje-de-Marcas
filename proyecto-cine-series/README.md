@@ -2,7 +2,16 @@
 
 Butaca es un sitio web de cine hecho con HTML. Reúne las películas mejor valoradas de TMDB en un catálogo agrupado por géneros, con fichas de película, una tabla comparativa y un formulario para proponer títulos nuevos. Todo el contenido sale de la API pública de TMDB.
 
-Este repositorio contiene la **Fase 1 (estructura)** del Proyecto 1 de Lenguajes de Marcas: solo HTML, sin CSS ni JavaScript. El sitio se ve con los estilos por defecto del navegador. La Fase 2 añadirá la hoja de estilos.
+Este repositorio contiene la **Fase 2 (estilos)** del Proyecto 1 de Lenguajes de Marcas: la estructura HTML de la Fase 1 y una hoja de estilos única, sin JavaScript, que define la presentación del sitio.
+
+**Sitio publicado:** <https://envasador.github.io/lenguajes-de-marcas/proyectos/aplicacion-web/>
+
+## Fase 2: estilos
+
+La Fase 2 añade `css/style.css`, una hoja de estilos común a todas las páginas. Define la identidad visual de Butaca (paleta, tipografía y composición) y los estilos de la cabecera, la rejilla de películas, las tablas, el formulario, las fichas individuales, las migas de pan y el pie de página. También incluye adaptaciones para móvil, tablet y escritorio, y una variante para el modo oscuro del sistema.
+
+- **Sitio publicado:** <https://envasador.github.io/lenguajes-de-marcas/proyectos/aplicacion-web/>
+- **Hoja de estilos:** `css/style.css`
 
 ## La API
 
@@ -122,6 +131,8 @@ Avisos que no corrijo y por qué: ninguno.
 │   ├── cadena-perpetua.html
 │   ├── el-padrino.html
 │   └── el-viaje-de-chihiro.html
+├── css/
+│   └── style.css
 ├── assets/
 │   └── img/          (20 pósters: poster-{id}.jpg)
 ├── datos/            (catalogo.json, genero.json y el detalle de 8 películas)
