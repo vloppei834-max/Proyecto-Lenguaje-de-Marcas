@@ -435,6 +435,88 @@ input[type="checkbox"].proposal-form__control {
   color: var(--color-muted);
 }
 
+.movie-detail {
+  display: grid;
+  grid-template-columns: minmax(220px, 330px) 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  box-shadow: 0 8px 24px rgb(24 32 42 / 7%);
+}
+
+.movie-detail__header {
+  grid-column: 1 / -1;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.movie-detail__title {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.05;
+}
+
+.movie-detail__tagline {
+  margin: 0.5rem 0 0;
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.movie-detail__poster {
+  grid-row: span 4;
+  margin: 0;
+}
+
+.movie-detail__poster img {
+  display: block;
+  width: 100%;
+  border-radius: 0.35rem;
+  background: #e5e0d7;
+}
+
+.movie-detail__poster figcaption {
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.movie-detail__section {
+  grid-column: 2;
+  min-width: 0;
+}
+
+.movie-detail__section-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.4rem;
+}
+
+.movie-detail__facts,
+.movie-detail__cast {
+  display: grid;
+  grid-template-columns: minmax(135px, 0.35fr) 1fr;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+}
+
+.movie-detail__facts ul,
+.movie-detail__cast ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.movie-detail__video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: 0.35rem;
+  background: #111;
+}
+
 /* Adaptaciones para pantallas pequeñas */
 @media (max-width: 760px) {
   .site-header {
@@ -527,5 +609,13 @@ input[type="checkbox"].proposal-form__control {
   .proposal-form__button--secondary:hover,
   .proposal-form__button--secondary:focus-visible {
     color: #111820;
+  }
+
+  .movie-detail {
+    box-shadow: 0 8px 24px rgb(0 0 0 / 25%);
+  }
+
+  .movie-detail__poster img {
+    background: #2a3542;
   }
 }
