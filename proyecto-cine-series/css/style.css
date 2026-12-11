@@ -7,7 +7,7 @@
 :root {
   color-scheme: light;
   --color-ink: #18202a;
-  --color-muted: #657181;
+  --color-muted: #5f6a79;
   --color-accent: #b53232;
   --color-accent-dark: #822121;
   --color-background: #f3efe7;
@@ -27,6 +27,10 @@ body {
 img,
 iframe {
   max-width: 100%;
+}
+
+img {
+  height: auto;
 }
 
 a {
@@ -98,6 +102,11 @@ a:focus-visible {
 .site-nav a:focus-visible,
 .site-nav a[aria-current="page"] {
   border-bottom-color: #fff;
+}
+
+.site-nav a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 
 
@@ -253,6 +262,7 @@ a:focus-visible {
 
 .table-scroll {
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   margin: 1rem 0;
   border: 1px solid var(--color-border);
   border-radius: 0.35rem;
@@ -414,6 +424,11 @@ input[type="checkbox"].proposal-form__control {
   color: #fff;
 }
 
+.proposal-form__button:focus-visible {
+  outline: 3px solid var(--color-accent-dark);
+  outline-offset: 2px;
+}
+
 .breadcrumb {
   width: min(1180px, calc(100% - 2rem));
   margin: 1.25rem auto 0;
@@ -539,6 +554,12 @@ input[type="checkbox"].proposal-form__control {
 
   .site-nav__list {
     gap: 0.25rem 0.8rem;
+  }
+
+  .site-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
   }
 
   .content-section dl,
