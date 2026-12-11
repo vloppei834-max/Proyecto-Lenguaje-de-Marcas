@@ -1,19 +1,12 @@
 # Butaca
 
-Butaca es un sitio web de cine hecho con HTML. Reúne las películas mejor valoradas de TMDB en un catálogo agrupado por géneros, con fichas de película, una tabla comparativa y un formulario para proponer títulos nuevos. Todo el contenido sale de la API pública de TMDB.
+Butaca es un sitio web de cine hecho con HTML y CSS. Reúne las películas mejor valoradas de TMDB en un catálogo agrupado por géneros, con fichas de película, una tabla comparativa y un formulario para proponer títulos nuevos. Todo el contenido sale de la API pública de TMDB.
 
-Este repositorio contiene la **Fase 2 (estilos)** del Proyecto 1 de Lenguajes de Marcas: la estructura HTML de la Fase 1 y una hoja de estilos única, sin JavaScript, que define la presentación del sitio.
+Este repositorio contiene las dos fases del Proyecto 1 de Lenguajes de Marcas: la estructura HTML de la Fase 1 y la hoja de estilos única de la Fase 2, sin JavaScript. Cada fase se documenta en su propio apartado.
 
-**Sitio publicado:** <https://envasador.github.io/lenguajes-de-marcas/proyectos/aplicacion-web/>
+## Fase 1 · La estructura
 
-## Fase 2: estilos
-
-La Fase 2 añade `css/style.css`, una hoja de estilos común a todas las páginas. Define la identidad visual de Butaca (paleta, tipografía y composición) y los estilos de la cabecera, la rejilla de películas, las tablas, el formulario, las fichas individuales, las migas de pan y el pie de página. También incluye adaptaciones para móvil, tablet y escritorio, y una variante para el modo oscuro del sistema.
-
-- **Sitio publicado:** <https://envasador.github.io/lenguajes-de-marcas/proyectos/aplicacion-web/>
-- **Hoja de estilos:** `css/style.css`
-
-## La API
+### La API
 
 | | |
 |---|---|
@@ -24,7 +17,7 @@ La Fase 2 añade `css/style.css`, una hoja de estilos común a todas las página
 | **Condiciones de uso** | Gratuita para proyectos no comerciales si se atribuye a TMDB como fuente de los datos y de las imágenes. Hay que mostrar el aviso «This product uses the TMDB API but is not endorsed or certified by TMDB.» (está en el pie de todas las páginas). TMDB indica que no reclama la propiedad de las imágenes ni de los datos de la API. |
 | **Acceso** | Clave de API gratuita, que se consigue registrándose en TMDB. La clave **no está en el repositorio**: en las direcciones aparece como `TU_CLAVE`. |
 
-### Peticiones realizadas
+#### Peticiones realizadas
 
 Las respuestas se guardaron el 8 de noviembre de 2026 y el contenido del sitio sale de esos archivos.
 
@@ -37,7 +30,7 @@ Las respuestas se guardaron el 8 de noviembre de 2026 y el contenido del sitio s
 
 Los ids de las ocho películas con detalle son 278 (Cadena perpetua), 238 (El padrino), 240 (El padrino II), 424 (La lista de Schindler), 155 (El caballero oscuro), 122 (El señor de los anillos: El retorno del rey), 497 (La milla verde) y 129 (El viaje de Chihiro).
 
-## De los campos del JSON a las etiquetas
+### De los campos del JSON a las etiquetas
 
 Esta tabla es el puente entre el JSON y el HTML: partí de lo que significa cada dato para quien lee la web y de ahí salió la etiqueta.
 
@@ -62,7 +55,7 @@ Esta tabla es el puente entre el JSON y el HTML: partí de lo que significa cada
 
 Campos que descarté por no aportar nada al lector: `adult`, `backdrop_path`, `belongs_to_collection`, `homepage`, `origin_country`, `popularity`, `production_companies`, `softcore`, `spoken_languages`, `status` y `video`.
 
-## Qué hay en cada página
+### Qué hay en cada página
 
 | Página | Contenido |
 |---|---|
@@ -75,7 +68,7 @@ Campos que descarté por no aportar nada al lector: `adult`, `backdrop_path`, `b
 
 Como el tráiler está incrustado desde YouTube, no hay archivos propios de audio o vídeo: la carpeta `assets/media/` no se usa.
 
-## Decisiones de marcado
+### Decisiones de marcado
 
 **1. El nombre del sitio: ¿`<h1>` o `<p>`?** En la cabecera aparece «Butaca» como enlace a la portada. Dudé si usar un `<h1>`, porque es el título del sitio. Me quedé con un `<p>` porque cada página debe tener un único `<h1>` y ese tiene que describir lo que hay en la página («Catálogo de películas», «Comparativa de películas»…), no el nombre del sitio, que se repite en todas.
 
@@ -95,28 +88,123 @@ Otras decisiones menores:
 - Los textos que la API devuelve en inglés (países, nombres de personajes) los dejé así y los marqué con `lang="en"`.
 - El tráiler se incrusta con `youtube-nocookie.com` y va acompañado de un enlace directo a YouTube por si no se puede reproducir.
 
-## Notas sobre los datos
+### Notas sobre los datos
 
 - El listado (`top_rated`) y el detalle de una película se pidieron en momentos distintos, y TMDB actualiza notas y votos a diario. Por eso a veces difieren en las milésimas (por ejemplo, 31.796 y 31.797 votos para *Cadena perpetua*). Con un decimal la nota se ve igual en las dos.
 - El catálogo usa los datos del listado; las fichas y la comparativa, los del detalle.
 - Los textos alternativos de los pósters los escribí a partir de la sinopsis y de los datos de cada película.
 
-## Validación
+## Fase 2 · La presentación
 
-Todas las páginas se pasan por el [validador de W3C](https://validator.w3.org/) antes de cerrar la fase.
+En la Fase 2 he creado `css/style.css`, una sola hoja que enlazan las ocho páginas (las fichas, con `../css/style.css`). He dejado el HTML sin estilos: no hay atributos `style` ni bloques `<style>`.
 
-| Página | Errores | Avisos |
+He reunido en la hoja los colores, la tipografía, la composición y los estilos de la cabecera, la rejilla, las tablas, el formulario, las fichas, las migas y el pie. También he preparado la adaptación a móvil, tablet y escritorio, y el modo oscuro. Cuento cómo lo he comprobado en [Accesibilidad](#accesibilidad) y [Validación](#validación).
+
+- **Hoja de estilos:** `css/style.css`
+
+### Paleta de colores
+
+He definido los colores una sola vez, como variables en `:root`. Para el modo oscuro, el bloque `@media (prefers-color-scheme: dark)` cambia esos mismos valores. Así, si quiero cambiar el color principal, solo tengo que modificar una línea para que se actualice en todas las páginas.
+
+| Variable | Claro | Oscuro | Uso |
+|---|---|---|---|
+| `--color-ink` | `#18202a` | `#e8edf3` | Texto principal |
+| `--color-muted` | `#5f6a79` | `#abb5c1` | Texto secundario: introducciones, migas, pies de imagen y ayudas |
+| `--color-accent` | `#b53232` | `#e36a6a` | Acento: bordes, botón principal y foco |
+| `--color-accent-dark` | `#822121` | `#f08a8a` | Enlaces y estados de hover |
+| `--color-background` | `#f3efe7` | `#111820` | Fondo de la página |
+| `--color-surface` | `#ffffff` | `#1b2430` | Tarjetas, secciones y formulario |
+| `--color-border` | `#ddd5c7` | `#3a4654` | Bordes y separadores |
+
+En el modo oscuro he intercambiado los dos rojos: `--color-accent-dark` queda más claro que `--color-accent` para que los enlaces se lean sobre el fondo. He dejado tres colores fuera de las variables porque siempre van sobre su propio fondo: la cabecera y el pie (`#111820` con texto blanco), la cabecera de las tablas (`#29333f`) y los bloques de código (`#202832`).
+
+### Tipografía
+
+He elegido Georgia para todo el sitio, con Times New Roman y una serif normal como alternativas. No he descargado ninguna fuente: así evito peticiones a otros servidores, el texto no parpadea al cargar y se sigue leyendo igual sin conexión.
+
+Para marcar la jerarquía, he combinado distintos tamaños y pesos:
+
+- El título de la página va con `clamp(2rem, 5vw, 3.5rem)` y un interlineado de `1.05`.
+- Los títulos de sección, con `clamp(1.5rem, 3vw, 2rem)`; los subtítulos, a `1.25rem`.
+- Los títulos de las tarjetas y de las secciones de las fichas van entre `1.15rem` y `1.4rem`.
+- El texto de apoyo (pies, ayudas y migas) va entre `0.85rem` y `0.92rem`, y el cuerpo tiene un interlineado de `1.6`.
+- Uso negrita en los términos de las listas de descripción, en las etiquetas y en las leyendas del formulario, y cursiva en el lema de la ficha.
+
+### Composición
+
+- He centrado el contenido en `min(1180px, 100% - 2rem)`.
+- He dado a las secciones y las tarjetas la misma superficie, un borde de 1px, un radio de `0.5rem` y una sombra suave.
+- He montado el catálogo con `repeat(auto-fit, minmax(220px, 1fr))`, para que las columnas se añadan cuando hay espacio.
+- He organizado cada ficha en dos columnas (`minmax(220px, 330px)` y `1fr`). El póster ocupa cuatro filas y la cabecera cruza las dos.
+- He limitado el formulario a 850px y los controles a 480px.
+- He puesto las tablas dentro de `.table-scroll`, con `overflow-x: auto`. La comparativa mide 850px y la de peticiones, 720px.
+- He añadido cambios al pasar el ratón y `:focus-visible` a los enlaces, el menú y los botones; el contenedor de las tablas también tiene foco visible.
+
+### Diseño adaptable
+
+He adaptado el sitio con un punto de ruptura principal de 760px y una rejilla que añade columnas cuando hay espacio:
+
+| Ancho | Comportamiento |
+|---|---|
+| Hasta 760px | La cabecera se apila en columna, los enlaces del menú tienen 44px de alto, las listas de datos pasan a una columna y la ficha también, con el póster limitado a 330px. El catálogo se queda en una columna en los móviles estrechos. |
+| 761px en adelante | La cabecera vuelve a una fila y la ficha recupera sus dos columnas; el catálogo ya muestra tres columnas. |
+| 1440px | El catálogo llega a cinco columnas. |
+
+Lo probé a 320, 390, 480, 768, 1024 y 1200px en las ocho páginas, y también en los límites de 760/761, 820, 900 y 1440px. En ninguno de esos anchos la página se desplaza en horizontal y los pósters mantienen su proporción.
+
+**La tabla comparativa en el móvil.** Preferí dejar la tabla entera y desplazarla solo dentro de `.table-scroll`, con `overscroll-behavior-x: contain` para que el gesto no arrastre también la página. Pensé en convertir cada fila en una tarjeta, pero la comparación se hace entre columnas y en tarjetas las cifras dejarían de estar alineadas. La tabla conserva su `<caption>`, las cabeceras de fila y columna y la fila de medias. El contenedor lleva `tabindex="0"`, `role="region"` y un `aria-label`, y se ve el foco cuando lo recorres con el teclado.
+
+### Modo oscuro
+
+He configurado el modo oscuro para que se active cuando el sistema lo usa. Además de cambiar las variables, he ajustado los elementos que no dependen de ellas: el título principal (`#f5f7fa`), el fondo de los pósters (`#2a3542`), las sombras, el fondo de las citas (`#252f3b`), las filas alternas, el pie de la tabla y los controles del formulario. Con `color-scheme: dark`, los controles nativos (fecha, selector, barras de desplazamiento) también aparecen en oscuro.
+
+### Accesibilidad
+
+He comprobado que se puede recorrer todo el sitio con el teclado. El primer elemento que recibe el foco es «Saltar al contenido»; después van la marca, el menú y el contenido. Al enfocarse, los enlaces cambian de color, la navegación y los botones muestran un contorno de 2–3px y el contenedor de las tablas, uno de 3px separado del borde. No he quitado el foco con `outline: none` en ningún sitio.
+
+Para el contraste medí los colores reales de la hoja:
+
+| Combinación | Claro | Oscuro |
+|---|---|---|
+| Texto principal sobre el fondo | 14.32:1 | 15.18:1 |
+| Texto secundario sobre el fondo | 4.79:1 | 8.60:1 |
+| Texto secundario sobre tarjeta | 5.49:1 | 7.54:1 |
+| Enlace sobre el fondo | 8.37:1 | 7.41:1 |
+| Texto del botón sobre el acento | 6.06:1 | 7.41:1 |
+
+He comprobado que todas las combinaciones superan el 4.5:1 que pide el nivel AA para texto normal.
+
+Pasé Lighthouse (13.4.1) por cinco páginas: portada, catálogo, comparativa, propuesta y la ficha de *El padrino*. En las cinco obtuve **100 en accesibilidad, 100 en buenas prácticas y 100 en SEO**. Como Lighthouse no me dice cómo se ve la página a cada ancho, también comprobé la adaptación por separado, con los anchos de arriba.
+
+Estas son las cosas que encontré y cómo las arreglé:
+
+- El texto secundario del modo claro (`#657181` sobre `#f3efe7`) daba **4.33:1**, por debajo de AA. Lo oscurecí a `#5f6a79`, que da 4.79:1 sobre el fondo y 5.49:1 sobre las tarjetas.
+- Ni el menú ni los botones tenían un contorno de foco propio. Les puse uno de 2px a los enlaces del menú y de 3px a los botones.
+- En el móvil, los enlaces del menú tenían una zona táctil muy pequeña. Ahora miden 44px de alto.
+- Añadí `overscroll-behavior-x: contain` al contenedor de las tablas para que el desplazamiento horizontal no se contagie a la página.
+- Los pósters se estiraban porque el HTML lleva `width` y `height`. Con `img { height: auto; }` recuperaron su proporción.
+
+### Validación
+
+Al cerrar la Fase 2 (11 de diciembre de 2026), pasé las ocho páginas por el [validador HTML del W3C](https://validator.w3.org/nu/) y la hoja por el [validador CSS](https://jigsaw.w3.org/css-validator/). En todos los casos obtuve **0 errores y 0 avisos**.
+
+| Documento | Errores | Avisos |
 |---|---|---|
 | `index.html` | 0 | 0 |
 | `catalogo.html` | 0 | 0 |
 | `comparativa.html` | 0 | 0 |
-| `sobre-los-datos.html` | 0 | 0 |
 | `propuesta.html` | 0 | 0 |
+| `sobre-los-datos.html` | 0 | 0 |
 | `fichas/cadena-perpetua.html` | 0 | 0 |
 | `fichas/el-padrino.html` | 0 | 0 |
 | `fichas/el-viaje-de-chihiro.html` | 0 | 0 |
+| `css/style.css` | 0 | 0 |
 
 Avisos que no corrijo y por qué: ninguno.
+
+### Contenido y presentación
+
+Separar el contenido de la presentación me ha servido para cambiar el aspecto de todo el sitio sin tocar el HTML. El caso más claro fue el de los pósters: las fichas llevan `width="500"` y `height="750"` en el `<img>`, y al ponerles `width: 100%` con la hoja se estiraban. Me bastó con añadir `img { height: auto; }` una vez para que las tres fichas y el catálogo volvieran a tener su proporción. Con los colores pasa lo mismo: cambiando `--color-muted` en una línea se ajustaron a la vez las migas, las introducciones, los pies de imagen y las ayudas del formulario de las ocho páginas.
 
 ## Estructura del repositorio
 
